@@ -1,13 +1,9 @@
 name: Get Citation Data
 
 on:
-  page_build:
   workflow_dispatch:
   push:
     branches: [main]
-    paths:
-      - .github/workflows/google_scholar_crawler.yaml
-      - google_scholar_crawler/**
   schedule:
     - cron: '17 8 * * *'
 
@@ -29,6 +25,7 @@ jobs:
       - name: Fetch Google Scholar citations
         working-directory: google_scholar_crawler
         env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
         run: python main.py
       - name: Publish citation data
