@@ -1,12 +1,11 @@
-from scholarly import scholarly, ProxyGenerator
+from scholarly import scholarly
 import jsonpickle
 import json
 from datetime import datetime
 import os
 
-pg = ProxyGenerator()
-pg.FreeProxies()  # Use free rotating proxies
-scholarly.use_proxy(pg)
+scholarly.set_timeout(10)
+scholarly.set_retries(1)
 
 author: dict = scholarly.search_author_id(os.environ['GOOGLE_SCHOLAR_ID'])
 scholarly.fill(author, sections=['basics', 'indices', 'counts', 'publications'])

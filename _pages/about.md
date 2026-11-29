@@ -19,7 +19,7 @@ redirect_from:
 
 I'm Ke Hong (洪可), a Ph.D. candidate at [NICS-EFC Lab](https://nicsefc.ee.tsinghua.edu.cn/), supervised by [Prof. Yu Wang](https://scholar.google.com/citations?user=j8JGVvoAAAAJ). During my internship in the Inference Computing Group at Infinigence-AI, I am mentored by [Xiuhong Li](https://scholar.google.com/citations?user=90eREm0AAAAJ) and [Prof. Guohao Dai](https://scholar.google.com/citations?user=gz3Tkl0AAAAJ). 
 
-My research interests include machine learning systems (MLSys) and high-performance computing on GPUs. Recently, I have been working to optimize the serving systems for large language models (LLMs) and visual generative models. I have published about 20 papers, including 6 as the first/co-first author in top conferences such as MLSys, EuroSys, and NeurIPS, with citations of <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>. I hope to do research that is interesting and useful.
+My research interests include machine learning systems (MLSys) and high-performance computing on GPUs. Recently, I have been working to optimize the serving systems for large language models (LLMs) and visual generative models. I have published about 20 papers, including 6 as the first/co-first author in top conferences such as MLSys, EuroSys, and NeurIPS, with citations of <a href='{{ site.author.googlescholar }}'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>. I hope to do research that is interesting and useful.
 
 If you are interested in any of my works or potential collaborations, feel free to reach out—I’d be happy to connect!
 
@@ -50,8 +50,8 @@ If you are interested in any of my works or potential collaborations, feel free 
 
 Siqi Chen *, **Ke Hong** *, Tianchen Zhao, Ruiqi Xie, Zhenhua Zhu, Xudong Zhang, Yu Wang †
 
-[**Paper**](https://arxiv.org/pdf/2511.23113) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> | 
-[**Code**](https://github.com/thu-nics/db-SP) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+[**Paper**](https://arxiv.org/pdf/2511.23113) |
+[**Code**](https://github.com/thu-nics/db-SP) <strong><span class='show_paper_citations' data='134qQG4AAAAJ:Zph67rFs4hoC'></span></strong>
 
 </div>
 </div>
@@ -64,8 +64,8 @@ and Communication via Signaling and Reordering
 
 **Ke Hong**, Xiuhong Li †, Minxu Liu, Qiuli Mao, Tianqi Wu, Zixiao Huang, Lufang Chen, Zhong Wang, Yichong Zhang, Zhenhua Zhu, Guohao Dai †, Yu Wang †
 
-[**Paper**](https://arxiv.org/pdf/2504.19519) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> |
-[**Code**](https://github.com/infinigence/FlashOverlap) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+[**Paper**](https://arxiv.org/pdf/2504.19519) |
+[**Code**](https://github.com/infinigence/FlashOverlap) <strong><span class='show_paper_citations' data='134qQG4AAAAJ:ULOm3_A8WrAC'></span></strong>
  
 </div>
 </div>
@@ -77,7 +77,7 @@ PAROAttention: Pattern-Aware ReOrdering for Efficient Sparse and Quantized Atten
 
 Tianchen Zhao *, **Ke Hong** *, Xinhao Yang *, Xuefeng Xiao, Huixia Li, Feng Ling, Ruiqi Xie, Siqi Chen, Hongyu Zhu, Yichong Zhang, Yu Wang †
 
-[**Paper**](https://openreview.net/pdf?id=UPELg2oUo3) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+[**Paper**](https://openreview.net/pdf?id=UPELg2oUo3) <strong><span class='show_paper_citations' data='134qQG4AAAAJ:LkGwnXOMwfcC'></span></strong>
 
 </div>
 </div>
@@ -89,7 +89,7 @@ semi-pd: Towards efficient llm serving via phase-wise disaggregated computation 
 
 **Ke Hong**, Lufang Chen, Zhong Wang, Xiuhong Li †, Qiuli Mao, Jianping Ma, Chao Xiong, Guanyu Wu, Buhe Han, Guohao Dai †, Yun Liang, Yu Wang †
 
-[**Paper**](https://arxiv.org/pdf/2504.19867) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> ｜[**Code**](https://github.com/infinigence/Semi-PD) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+[**Paper**](https://arxiv.org/pdf/2504.19867) ｜[**Code**](https://github.com/infinigence/Semi-PD) <strong><span class='show_paper_citations' data='134qQG4AAAAJ:WF5omc3nYNoC'></span></strong>
 
 </div>
 </div>
@@ -101,7 +101,7 @@ SOLA: Optimizing SLO Attainment for Large Language Model Serving with State-Awar
 
 **Ke Hong**, Xiuhong Li †, Lufang Chen, Qiuli Mao, Xuefei Ning, Guohao Dai †, Shengen Yan, Yun Liang, Yu Wang †
 
-[**Paper**](https://proceedings.mlsys.org/paper_files/paper/2025/file/bc82dbfbfa43232be85b8d9838f49c3e-Paper-Conference.pdf) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+[**Paper**](https://proceedings.mlsys.org/paper_files/paper/2025/file/bc82dbfbfa43232be85b8d9838f49c3e-Paper-Conference.pdf) <strong><span class='show_paper_citations' data='134qQG4AAAAJ:_FxGoFyzp5QC'></span></strong>
 
 </div>
 </div>
@@ -113,9 +113,9 @@ FlashDecoding++: Faster Large Language Model Inference with Asynchronization, Fl
 
 **Ke Hong** *, Guohao Dai *†, Jiaming Xu *, Qiuli Mao, Xiuhong Li, Jun Liu, Kangdi Chen, Yuhan Dong, Yu Wang †
 
-[**Hugging Face Daily Paper #1**](https://huggingface.co/papers/2311.01282) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> | 
-[**Paper**](https://proceedings.mlsys.org/paper_files/paper/2024/file/5321b1dabcd2be188d796c21b733e8c7-Paper-Conference.pdf) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> |
-[**Demo**](https://github.com/hkeee21/FlashDecodingPlusAE) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+[**Hugging Face Daily Paper #1**](https://huggingface.co/papers/2311.01282) |
+[**Paper**](https://proceedings.mlsys.org/paper_files/paper/2024/file/5321b1dabcd2be188d796c21b733e8c7-Paper-Conference.pdf) |
+[**Demo**](https://github.com/hkeee21/FlashDecodingPlusAE) <strong><span class='show_paper_citations' data='134qQG4AAAAJ:hqOjcs7Dif8C'></span></strong>
 
 </div>
 </div>
@@ -127,8 +127,8 @@ Exploiting Hardware Utilization and Adaptive Dataflow for Sparse Convolution in 
 
 **Ke Hong** *, Zhongming Yu *, Guohao Dai †, Xinhao Yang, Yaoxiu Lian, Zehao Liu, Ningyi Xu, Yuhan Dong, Yu Wang †
 
-[**Paper**](https://proceedings.mlsys.org/paper_files/paper/2023/file/8e3e27d07b3f663b7f85c819b9692163-Paper-mlsys2023.pdf) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> |
-[**Code**](https://github.com/hkeee21/PCEngine) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+[**Paper**](https://proceedings.mlsys.org/paper_files/paper/2023/file/8e3e27d07b3f663b7f85c819b9692163-Paper-mlsys2023.pdf) |
+[**Code**](https://github.com/hkeee21/PCEngine) <strong><span class='show_paper_citations' data='134qQG4AAAAJ:u-x6o8ySG0sC'></span></strong>
 
 </div>
 </div>
