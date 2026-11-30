@@ -8,18 +8,11 @@ redirect_from:
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 
 I'm Ke Hong (洪可), a Ph.D. candidate at [NICS-EFC Lab](https://nicsefc.ee.tsinghua.edu.cn/), supervised by [Prof. Yu Wang](https://scholar.google.com/citations?user=j8JGVvoAAAAJ). During my internship in the Inference Computing Group at Infinigence-AI, I am mentored by [Xiuhong Li](https://scholar.google.com/citations?user=90eREm0AAAAJ) and [Prof. Guohao Dai](https://scholar.google.com/citations?user=gz3Tkl0AAAAJ). 
 
-My research interests include machine learning systems (MLSys) and high-performance computing on GPUs. Recently, I have been working to optimize the serving systems for large language models (LLMs) and visual generative models. I have published about 20 papers, including 6 as the first/co-first author in top conferences such as MLSys, EuroSys, and NeurIPS, with citations of <a href='{{ site.author.googlescholar }}'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>. I hope to do research that is interesting and useful.
+My research interests include machine learning systems (MLSys) and high-performance computing on GPUs. Recently, I have been working to optimize the serving systems for large language models (LLMs) and visual generative models. I have published about 20 papers, including 6 as the first/co-first author in top conferences such as MLSys, EuroSys, and NeurIPS, with citations of <a class="scholar-badge" href="{{ site.author.googlescholar }}" title="View citations on Google Scholar"><span><i class="fas fa-graduation-cap" aria-hidden="true"></i> citations</span><span id="total_cit"></span></a>. I hope to do research that is interesting and useful.
 
 If you are interested in any of my works or potential collaborations, feel free to reach out—I’d be happy to connect!
 

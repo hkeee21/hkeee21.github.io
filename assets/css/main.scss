@@ -107,3 +107,19 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+.scholar-badge {
+    display: inline-flex;
+    align-items: stretch;
+    vertical-align: middle;
+    overflow: hidden;
+    border-radius: 3px;
+    background: #f6f6f6;
+    color: #333;
+    font: 12px/20px Verdana, sans-serif;
+    text-decoration: none;
+
+    span { padding: 0 5px; }
+    #total_cit { background: #9cf; color: #123; }
+    #total_cit:empty { display: none; }
+}

@@ -5,7 +5,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '17 8 * * *'
+    - cron: '17 2,8,14,20 * * *'
 
 concurrency: google-scholar-stats
 
@@ -39,3 +39,10 @@ jobs:
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Update citation data"
             git push origin HEAD:refs/heads/google-scholar-stats
           fi
+      - name: Refresh citation data on jsDelivr
+        run: |
+          for file in gs_data.json gs_data_shieldsio.json; do
+            curl --fail --silent --show-error --max-time 20 --output /dev/null \
+              "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@google-scholar-stats/$file" \
+              || echo "::warning::Could not refresh the jsDelivr cache for $file"
+          done

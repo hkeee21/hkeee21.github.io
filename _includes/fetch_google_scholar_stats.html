@@ -1,19 +1,39 @@
 <script>
-    $(document).ready(function () {
-        {% if site.google_scholar_stats_use_cdn %}
-        var gsDataBaseUrl = 'https://cdn.jsdelivr.net/gh/{{ site.repository }}@'
-        {% else %}
-        var gsDataBaseUrl = 'https://raw.githubusercontent.com/{{ site.repository }}/'
-        {% endif %}
-        $.getJSON(gsDataBaseUrl + "google-scholar-stats/gs_data.json", function (data) {
-            var total = document.getElementById('total_cit');
-            if (total) total.textContent = data.citedby;
-            var citationEles = document.getElementsByClassName('show_paper_citations')
-            Array.prototype.forEach.call(citationEles, element => {
-                var paperId = element.getAttribute('data')
-                var paper = data.publications[paperId];
-                if (paper) element.textContent = '| Citations: ' + paper.num_citations;
+    $(function () {
+        const total = document.getElementById('total_cit');
+        const papers = document.querySelectorAll('.show_paper_citations');
+        if (!total && !papers.length) return;
+
+        let displayedTime = -Infinity;
+        function showStats(data) {
+            if (!Number.isSafeInteger(data.citedby) || !data.publications) return;
+            const updated = new Date(data.updated);
+            if (!Number.isFinite(updated.getTime()) || updated.getTime() <= displayedTime) return;
+            displayedTime = updated.getTime();
+
+            if (total) {
+                total.textContent = data.citedby;
+                total.parentElement.title = 'Google Scholar citations updated ' + updated.toLocaleString();
+            }
+            papers.forEach(function (element) {
+                const paper = data.publications[element.getAttribute('data')];
+                element.textContent = paper ? '| Citations: ' + paper.num_citations : '';
             });
+        }
+
+        const sources = [
+            'https://raw.githubusercontent.com/{{ site.repository }}/google-scholar-stats/gs_data.json',
+            {% if site.google_scholar_stats_use_cdn %}
+            'https://cdn.jsdelivr.net/gh/{{ site.repository }}@google-scholar-stats/gs_data.json',
+            {% endif %}
+        ];
+        sources.forEach(function (url) {
+            fetch(url, { cache: 'no-cache' })
+                .then(function (response) {
+                    if (response.ok) return response.json();
+                })
+                .then(function (data) { if (data) showStats(data); })
+                .catch(function () { /* The other source or the Scholar link remains available. */ });
         });
-    })
+    });
 </script>
