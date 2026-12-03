@@ -17,7 +17,7 @@ My research interests include machine learning systems (MLSys) and high-performa
 If you are interested in any of my works or potential collaborations, feel free to reach out—I’d be happy to connect!
 
 # 🔥 News
-- *2026.06*: &nbsp;💻 Join SOSP'26 Artifact Evaluation Committee. 
+- *2026.12*: &nbsp;🎉 Won the 2026 ByteDance Scholarship.
 - *2026.05*: &nbsp;🎉 Dissertation research is accepted by DAC'26 Ph.D. Forum. 
 - *2026.03*: &nbsp;💻 Selected for MLSys'26 Artifact Evaluation Committee. 
 - *2026.02*: &nbsp;🧨 Happy Chinese New Year!
